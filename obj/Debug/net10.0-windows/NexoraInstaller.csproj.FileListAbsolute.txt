@@ -17,3 +17,4 @@ C:\Users\PC\Documents\GameProgrammierung\nexoraLauncher\NexoraInstaller\obj\Debu
 C:\Users\PC\Documents\GameProgrammierung\nexoraLauncher\NexoraInstaller\obj\Debug\net10.0-windows\NexoraInstaller.pdb
 C:\Users\PC\Documents\GameProgrammierung\nexoraLauncher\NexoraInstaller\obj\Debug\net10.0-windows\NexoraInstaller.genruntimeconfig.cache
 C:\Users\PC\Documents\GameProgrammierung\nexoraLauncher\NexoraInstaller\obj\Debug\net10.0-windows\ref\NexoraInstaller.dll
+C:\Users\PC\Documents\GameProgrammierung\nexoraLauncher\NexoraInstaller\obj\Debug\net10.0-windows\NexoraInstaller.sourcelink.json

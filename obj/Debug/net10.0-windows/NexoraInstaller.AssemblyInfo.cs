@@ -13,7 +13,7 @@ using System.Reflection;
 [assembly: System.Reflection.AssemblyCompanyAttribute("NexoraInstaller")]
 [assembly: System.Reflection.AssemblyConfigurationAttribute("Debug")]
 [assembly: System.Reflection.AssemblyFileVersionAttribute("1.0.0.0")]
-[assembly: System.Reflection.AssemblyInformationalVersionAttribute("1.0.0")]
+[assembly: System.Reflection.AssemblyInformationalVersionAttribute("1.0.0+38dde784de6430b1ede6b1adb691739c21daae28")]
 [assembly: System.Reflection.AssemblyProductAttribute("NexoraInstaller")]
 [assembly: System.Reflection.AssemblyTitleAttribute("NexoraInstaller")]
 [assembly: System.Reflection.AssemblyVersionAttribute("1.0.0.0")]
